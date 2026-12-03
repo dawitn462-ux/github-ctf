@@ -1,8 +1,6 @@
 # GITHUB CTF
 
-Welcome to the GitHub CTF!
-
-Your mission is to learn Git and GitHub.
+Welcome to the NQAT Cyber GitHub CTF!
 
 ## Challenge 1: Find the README Flag
 
